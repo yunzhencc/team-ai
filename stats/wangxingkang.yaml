@@ -1,0 +1,26 @@
+username: wangxingkang
+updatedAt: 2026-12-14T04:14:31.853Z
+skills: {}
+interventions:
+  sessions: 1
+  interrupt: 0
+  toolReject: 0
+  correction: 0
+prompts: 1
+tokens:
+  input: 0
+  output: 0
+  cacheRead: 0
+  cacheCreation: 0
+attended:
+  interventions:
+    sessions: 1
+    interrupt: 0
+    toolReject: 0
+    correction: 0
+  prompts: 1
+  tokens:
+    input: 0
+    output: 0
+    cacheRead: 0
+    cacheCreation: 0
