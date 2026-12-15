@@ -1,26 +1,58 @@
 username: wangxingkang
-updatedAt: 2026-12-14T04:14:31.853Z
+updatedAt: 2026-12-15T05:35:25.963Z
 skills: {}
 interventions:
-  sessions: 1
+  sessions: 2
   interrupt: 0
   toolReject: 0
   correction: 0
-prompts: 1
+prompts: 2
 tokens:
-  input: 0
-  output: 0
-  cacheRead: 0
+  input: 67050
+  output: 1494
+  cacheRead: 281088
   cacheCreation: 0
 attended:
   interventions:
-    sessions: 1
+    sessions: 2
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 1
+  prompts: 2
   tokens:
-    input: 0
-    output: 0
-    cacheRead: 0
+    input: 67050
+    output: 1494
+    cacheRead: 281088
     cacheCreation: 0
+  daily:
+    2026-12-14:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 1
+      durationMs: 103341
+      sessionsCorrected: 0
+      pricedRequests: 13
+      costMicros: 10264
+      cacheReadTokens: 281088
+      cacheEligibleInputTokens: 348138
+      priceVersion: litellm-2026-10-31-b264711
+daily:
+  2026-12-14:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 103341
+    sessionsCorrected: 0
+    pricedRequests: 13
+    costMicros: 10264
+    cacheReadTokens: 281088
+    cacheEligibleInputTokens: 348138
+    priceVersion: litellm-2026-10-31-b264711
+outcomes:
+  attended:
+    none:
+      sessions: 1
+      tokens:
+        input: 67050
+        output: 1494
+      interventions: 0
