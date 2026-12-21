@@ -1,28 +1,28 @@
 username: wangxingkang
-updatedAt: 2026-12-21T06:42:28.869Z
+updatedAt: 2026-12-21T06:43:14.213Z
 skills: {}
 interventions:
-  sessions: 3
+  sessions: 4
   interrupt: 0
   toolReject: 0
   correction: 0
-prompts: 5
+prompts: 6
 tokens:
-  input: 87649
-  output: 3093
-  cacheRead: 680405
+  input: 918894
+  output: 41443
+  cacheRead: 41292832
   cacheCreation: 0
 attended:
   interventions:
-    sessions: 3
+    sessions: 4
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 5
+  prompts: 6
   tokens:
-    input: 87649
-    output: 3093
-    cacheRead: 680405
+    input: 918894
+    output: 41443
+    cacheRead: 41292832
     cacheCreation: 0
   daily:
     2026-12-14:
@@ -47,6 +47,28 @@ attended:
       cacheReadTokens: 399317
       cacheEligibleInputTokens: 419916
       priceVersion: litellm-2026-10-31-b264711
+    2026-12-21:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 1
+      durationMs: 50439
+      sessionsCorrected: 0
+      pricedRequests: 26
+      costMicros: 7870830
+      cacheReadTokens: 40612427
+      cacheEligibleInputTokens: 41443672
+      priceVersion: litellm-2026-10-31-b264711
+    2026-12-20:
+      sessionsEnded: 0
+      sessionsSucceeded: 0
+      promptTurns: 0
+      durationMs: 0
+      sessionsCorrected: 0
+      pricedRequests: 153
+      costMicros: 11944072
+      cacheReadTokens: 0
+      cacheEligibleInputTokens: 0
+      priceVersion: litellm-2026-10-31-b264711
 daily:
   2026-12-14:
     sessionsEnded: 1
@@ -69,6 +91,28 @@ daily:
     costMicros: 12214
     cacheReadTokens: 399317
     cacheEligibleInputTokens: 419916
+    priceVersion: litellm-2026-10-31-b264711
+  2026-12-21:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 50439
+    sessionsCorrected: 0
+    pricedRequests: 26
+    costMicros: 7870830
+    cacheReadTokens: 40612427
+    cacheEligibleInputTokens: 41443672
+    priceVersion: litellm-2026-10-31-b264711
+  2026-12-20:
+    sessionsEnded: 0
+    sessionsSucceeded: 0
+    promptTurns: 0
+    durationMs: 0
+    sessionsCorrected: 0
+    pricedRequests: 153
+    costMicros: 11944072
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
 outcomes:
   attended:
